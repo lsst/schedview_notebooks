@@ -1,0 +1,30 @@
+title: Survey Coverage
+description: Visit Acquisition Rate and Sky Coverage
+authors:
+  - name: Lynne Jones
+    slack: Lynne
+parameters:
+  start_day_obs:
+    type: string
+    description: "Starting dayobs for visits (YYYYMMDD)"
+    format: dayobs
+    dynamic_default: "20260629"
+  day_obs:
+    type: string
+    description: "End dayobs for visits (YYYYMMDD)"
+    format: dayobs
+    dynamic_default: "today"
+  include_all_sci:
+    type: boolean
+    description: "False = only LSST survey visits; True = LSST survey & aos stability visits"
+    default: True
+  stepsize:
+    type: number
+    description: "Stepsize (in days) for plot movies; use 0 to just calculate values at end of period"
+    default: 60
+schedule:
+  rrule: "FREQ=WEEKLY;BYDAY=MO;BYHOUR=14;BYMINUTE=0;BYSECOND=0"
+  # Optional: omit timezone to default to UTC, or specify an IANA timezone
+  timezone: "UTC"
+  enabled: true
+
