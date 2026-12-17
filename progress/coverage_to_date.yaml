@@ -23,8 +23,5 @@ parameters:
     description: "Stepsize (in days) for plot movies; use 0 to just calculate values at end of period"
     default: 60
 schedule:
-  rrule: "FREQ=WEEKLY;BYDAY=MO;BYHOUR=14;BYMINUTE=0;BYSECOND=0"
-  # Optional: omit timezone to default to UTC, or specify an IANA timezone
-  timezone: "UTC"
-  enabled: true
-
+ - freq: "daily"
+   hour: 15
