@@ -8,7 +8,7 @@ parameters:
     type: string
     description: "Starting dayobs for visits (YYYYMMDD)"
     format: dayobs
-    dynamic_default: "20260629"
+    default: "20260629"
   day_obs:
     type: string
     description: "End dayobs for visits (YYYYMMDD)"
