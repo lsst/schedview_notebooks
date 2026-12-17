@@ -25,3 +25,7 @@ parameters:
 schedule:
  - freq: "daily"
    hour: 15
+   weekday:
+         - monday
+         - wednesday
+         - friday
