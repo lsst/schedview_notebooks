@@ -1,5 +1,5 @@
 title: Run Sim
-description: Run an FBS sim for a night or two 
+description: Run an FBS sim. Longer than a few nights will timeout in times square. 
 authors:
   - name: Lynne Jones
     slack: Lynne
@@ -19,12 +19,16 @@ parameters:
     default: false
   start_after_last_visit:
     type: boolean
-    description: "Start from config, add the visits in the night so far, then continue simulation after the end of the last visit "
+    description: "Start from config, add the visits in the night so far, then continue simulation after the end of the last visit."
     default: true
   run_no_downtime:
     type: boolean
     description: "Run sunset to sunrise with no downtime, from config."
     default: false
+  swap_seeing:
+    type: number
+    description: "Replace the simulation seeing database with a fixed value (specified here). Negative values will use the seeing database."
+    default: -1
 schedule_enabled: true
 schedule:
   - freq: "daily"
